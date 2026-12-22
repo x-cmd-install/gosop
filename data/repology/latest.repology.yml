@@ -1,3 +1,45 @@
+- repo: raspbian_stable
+  subrepo: main
+  srcname: gosop
+  binnames:
+    - gosop
+  visiblename: gosop
+  version: 1.1.0
+  origversion: 1.1.0-3
+  status: newest
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - martin@mdosch.de
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: gosop
+  binnames:
+    - gosop
+  visiblename: gosop
+  version: 1.1.0
+  origversion: 1.1.0-9
+  status: newest
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - martin@mdosch.de
+  categories:
+    - misc
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: gosop
+  binnames:
+    - gosop
+  visiblename: gosop
+  version: 0.0~git20221115.92fc880
+  origversion: 0.0~git20221115.92fc880-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - martin@mdosch.de
+  categories:
+    - misc
 - repo: arch
   subrepo: extra
   srcname: gosop
@@ -182,48 +224,6 @@
     - martin@mdosch.de
   categories:
     - utils
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: gosop
-  binnames:
-    - gosop
-  visiblename: gosop
-  version: 0.0~git20221115.92fc880
-  origversion: 0.0~git20221115.92fc880-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - martin@mdosch.de
-  categories:
-    - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: gosop
-  binnames:
-    - gosop
-  visiblename: gosop
-  version: 1.1.0
-  origversion: 1.1.0-3
-  status: newest
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - martin@mdosch.de
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: gosop
-  binnames:
-    - gosop
-  visiblename: gosop
-  version: 1.1.0
-  origversion: 1.1.0-9
-  status: newest
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - martin@mdosch.de
-  categories:
-    - misc
 - repo: ubuntu_24_04
   subrepo: noble/universe
   srcname: gosop
@@ -310,20 +310,6 @@
     - universe/misc
 - repo: ubuntu_27_04
   subrepo: tenacious/universe
-  srcname: gosop
-  binnames:
-    - gosop
-  visiblename: gosop
-  version: 1.1.0
-  origversion: 1.1.0-3build1
-  status: newest
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - martin@mdosch.de
-  categories:
-    - universe/misc
-- repo: ubuntu_27_04_proposed
-  subrepo: tenacious-proposed/universe
   srcname: gosop
   binnames:
     - gosop
